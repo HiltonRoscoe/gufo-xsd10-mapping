@@ -1,0 +1,45 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+
+# Citation-record module. Imports the citation vocabulary.
+# The reasoned spine does not import this vocabulary.
+# The 1.1 ontologies are not imported. Their editions differ from the
+# bibliographic entries, and the comments name the owner axioms that are false.
+# This module declares no class of either 1.1 ontology.
+# This item owns no citation-graph IRIs.
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ,
+            <https://hiltonroscoe.com/ns/gufo/markup#> ,
+            <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-XSD 1.0 mapping citation records"@en ;
+    rdfs:comment "Bibliographic entries for the two Second Edition recommendations. The modeled editions are the XSD 1.1 pins. No import."@en .
+
+cit:citedEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledBy a owl:ObjectProperty .
+
+xsd10:structuresCitation a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XML Schema Part 1: Structures Second Edition"@en ;
+    cit:citedEdition "XML Schema Part 1: Structures Second Edition, W3C Recommendation 28 October 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xsdstr#> ;
+    rdfs:comment "The bibliographic entry is XML Schema Part 1: Structures Second Edition, W3C Recommendation 28 October 2004. The modeled edition is W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures, W3C Recommendation 5 April 2012. The strings are not the same document, edition, and date, so the spine does not import https://hiltonroscoe.com/ns/gufo/xsdstr# and does not subclass its classes. The owner axiom that is false of xsdstr:SchemaDocumentElement is that section 1.4 makes the XML edition implementation-defined. Part 1 section 2.2 builds schema documents on XML 1.0 (Second Edition). markup:alignsWith names that axiom. Stopped, because no owner axiom can be named: section 3.8.6 All Group Limited, section 3.10 wildcard namespace forms, sections 2.2.2.2 and 3.3 substitution-group cardinality, and section 3.11 identity-constraint selectors."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xsdstr#> a owl:NamedIndividual ;
+    cit:modeledEdition "W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures, W3C Recommendation 5 April 2012" .
+
+xsd10:datatypesCitation a markup:Recommendation , markup:ReferencedPublication ;
+    rdfs:label "XML Schema Part 2: Datatypes Second Edition"@en ;
+    cit:citedEdition "XML Schema Part 2: Datatypes Second Edition, W3C Recommendation 28 October 2004" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xsddt#> ;
+    rdfs:comment "The bibliographic entry is XML Schema Part 2: Datatypes Second Edition, W3C Recommendation 28 October 2004. The modeled edition is W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012. The strings are not the same document, edition, and date, so the spine does not import https://hiltonroscoe.com/ns/gufo/xsddt# and does not subclass its classes. Owner axioms that are false, each named again by markup:alignsWith: xsddt:anyAtomicType says Every primitive datatype is derived from it, and each primitive has xsddt:baseType xsddt:anyAtomicType, which is false of Part 2 section 2.5.2; xsddt:date says Year zero is included, which is false of sections 3.2.7 and 3.2.9 and appendix D.3.2; xsddt:anyURI says The primitive datatype of IRIs, which is false of section 3.2.17; xsddt:QName admits a non-URI IRI and xsddt:NonUriIriNamespaceName says the 1.0-based QName datatype does not, which is false of section 3.2.18. Stopped for dateTime, gYearMonth, and gYear: the owner states Year zero is included only on xsddt:date."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xsddt#> a owl:NamedIndividual ;
+    cit:modeledEdition "W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, W3C Recommendation 5 April 2012" .

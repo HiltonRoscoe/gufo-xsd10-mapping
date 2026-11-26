@@ -1,0 +1,208 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#> .
+@prefix xsdstr: <https://hiltonroscoe.com/ns/gufo/xsdstr#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# The gate executes this file. A negative is cq:form inconsistency or disjoint.
+# A negative entailment, including an expected count of 0, fails the gate.
+<https://hiltonroscoe.com/ns/gufo/xsd10#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-XSD 1.0 mapping competency questions"@en ;
+    rdfs:comment "Imports, alignment, the categorizing type, and the disjoint value classes. A negative is an inconsistency probe or an asserted owl:disjointWith."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xsd10#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xsd10#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-primitive-categorizes> a cq:Question ;
+    cq:id "primitive-categorizes" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xsd10:PrimitiveDatatype gufo:categorizes xsd10:Primitive }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-date-subclasses-primitive> a cq:Question ;
+    cq:id "date-subclasses-primitive" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK { xsd10:Date rdfs:subClassOf xsd10:Primitive }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-date-is-type> a cq:Question ;
+    cq:id "date-is-type" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xsd10:Date a gufo:Type }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-date-derives-from-simple> a cq:Question ;
+    cq:id "date-derives-from-simple" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        ASK { xsd10:Date xsd10:derivesFrom xsd10:anySimpleTypeBase }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-date-aligns> a cq:Question ;
+    cq:id "date-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xsd10:Date markup:alignsWith xsddt:date }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-anyuri-aligns> a cq:Question ;
+    cq:id "anyuri-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xsd10:AnyURI markup:alignsWith xsddt:anyURI }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-qname-aligns> a cq:Question ;
+    cq:id "qname-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xsd10:QName markup:alignsWith xsddt:QName }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-primitive-aligns> a cq:Question ;
+    cq:id "primitive-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xsd10:PrimitiveDatatype markup:alignsWith xsddt:PrimitiveDatatype }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-schema-element-aligns> a cq:Question ;
+    cq:id "schema-element-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        PREFIX xsdstr: <https://hiltonroscoe.com/ns/gufo/xsdstr#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xsd10:SchemaDocumentElement markup:alignsWith xsdstr:SchemaDocumentElement }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-sample-date-value> a cq:Question ;
+    cq:id "sample-date-value" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#>
+        ASK { xsd10:sampleCalendarDate a xsd10:DateValue ; xsd10:hasDatatype xsd10:Date }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-disjoint-year-zero> a cq:Question ;
+    cq:id "disjoint-year-zero" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xsd10:DateValue ;
+    cq:right xsd10:YearZeroDate .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-disjoint-iri> a cq:Question ;
+    cq:id "disjoint-iri" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xsd10:UriReference ;
+    cq:right xsd10:NonUriIri .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-disjoint-namespace> a cq:Question ;
+    cq:id "disjoint-namespace" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xsd10:UriNamespaceName ;
+    cq:right xsd10:NonUriIriNamespace .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-inconsistent-year-zero> a cq:Question ;
+    cq:id "inconsistent-year-zero" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xsd10#probe-year-zero> a owl:Ontology .
+        xsd10:YearZeroDate rdfs:subClassOf xsd10:DateValue .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-inconsistent-atomic-base> a cq:Question ;
+    cq:id "inconsistent-atomic-base" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xsd10#probe-atomic-base> a owl:Ontology .
+        xsd10:derivesFrom a owl:ObjectProperty , owl:FunctionalProperty .
+        xsd10:anySimpleTypeBase owl:differentFrom xsd10:anyAtomicTypeBase .
+        xsd10:probePrimitive a xsd10:PrimitiveDatatype ;
+            xsd10:derivesFrom xsd10:anyAtomicTypeBase .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#cq-inconsistent-xml11-rules> a cq:Question ;
+    cq:id "inconsistent-xml11-rules" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xsd10#probe-xml11-rules> a owl:Ontology .
+        xsd10:usesCharacterRules a owl:ObjectProperty , owl:FunctionalProperty .
+        xsd10:xml10CharacterRules owl:differentFrom xsd10:xml11CharacterRules .
+        xsd10:sampleSchemaElement xsd10:usesCharacterRules xsd10:xml11CharacterRules .
+        """ .

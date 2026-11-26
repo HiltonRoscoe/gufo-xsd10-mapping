@@ -1,0 +1,71 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows, before any axiom. The clause map is docs/clause-map.md.
+#
+# Cited editions, the bibliographic entries:
+#   XML Schema Part 1: Structures Second Edition, W3C Recommendation 28 October 2004.
+#   XML Schema Part 2: Datatypes Second Edition, W3C Recommendation 28 October 2004.
+# Modeled editions, read from the pins:
+#   https://hiltonroscoe.com/ns/gufo/xsdstr#
+#     W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures,
+#     W3C Recommendation 5 April 2012.
+#   https://hiltonroscoe.com/ns/gufo/xsddt#
+#     W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes,
+#     W3C Recommendation 5 April 2012.
+# The strings do not match. The entries are not implementation-defined alternatives.
+# The spine does not import either ontology and does not subclass either ontology's classes.
+#
+# False owner axioms, named again on the local class, on markup:alignsWith, and
+# on the citation record. Not an import and not a subclass:
+#   Part 2 §2.5.2. anySimpleType is the base of every primitive.
+#     Owner: xsddt:anyAtomicType "Every primitive datatype is derived from it"
+#     and xsddt:baseType xsddt:anyAtomicType. Local: xsd10:PrimitiveDatatype.
+#   Part 2 §3.2.9 (year rule in §3.2.7 and appendix D.3.2). Year field 0000 is excluded.
+#     Owner: xsddt:date "Year zero is included." Local: xsd10:Date.
+#   Part 2 §3.2.17. anyURI is a URI reference, not an IRI.
+#     Owner: xsddt:anyURI "The primitive datatype of IRIs." Local: xsd10:AnyURI.
+#   Part 2 §3.2.18. A QName namespace name is a URI reference.
+#     Owner: xsddt:QName admits a non-URI IRI; xsddt:NonUriIriNamespaceName says
+#     the 1.0-based QName datatype does not. Local: xsd10:QName.
+#   Part 1 §2.2. Schema documents are XML 1.0 (Second Edition).
+#     Owner: xsdstr:SchemaDocumentElement, section 1.4 makes the XML edition
+#     implementation-defined. Local: xsd10:SchemaDocumentElement.
+#
+# Use the 1.1 IRI, no new class, when the stated owner axiom is not false.
+# The list is in docs/clause-map.md. Those IRIs are not declared here.
+# Stopped, because the contradicting owner axiom cannot be named:
+#   Part 1 §3.8.6 All Group Limited.
+#   Part 1 §3.10 wildcard namespace forms.
+#   Part 1 §2.2.2.2 and §3.3 substitution-group cardinality.
+#   Part 1 §3.11 identity-constraint selectors.
+#   Part 2 §3.2.7, §3.2.10, and §3.2.11 year field 0000
+#     (the owner states "Year zero is included" only on xsddt:date).
+#
+# This item owns no citation-graph IRIs. Citation records live in
+# ontology/references.ttl and import https://hiltonroscoe.com/ns/gufo/citation#.
+# This spine does not. It does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XSD 1.0 mapping spine"@en ;
+    rdfs:comment """
+        Mapping spine for XML Schema 1.0 Second Edition onto the XSD 1.1 ontologies.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared. The deltas are ontology/deltas.ttl.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        xsd10:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    """@en .
+
+xsd10:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

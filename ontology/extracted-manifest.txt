@@ -1,0 +1,492 @@
+FILE references/REC-xmlschema-1-20041028.html
+SECTIONS
+xml-schema-part-1-structures-second-edition		 XML Schema Part 1: Structures Second Edition
+w3c-recommendation-28-october-2004	xml-schema-part-1-structures-second-edition	 W3C Recommendation 28 October 2004
+w3c-recommendation-2-may-2001-second-edition-28-october-2004	xml-schema-part-1-structures-second-edition	 W3C Recommendation 2 May 2001, Second Edition 28 October 2004
+abstract	xml-schema-part-1-structures-second-edition	 Abstract
+status-of-this-document	xml-schema-part-1-structures-second-edition	 Status of this Document
+table-of-contents	xml-schema-part-1-structures-second-edition	 Table of Contents
+appendices	table-of-contents	 Appendices
+1-introduction	xml-schema-part-1-structures-second-edition	 1 Introduction
+1-1-purpose	1-introduction	       1.1 Purpose
+1-2-dependencies-on-other-specifications	1-introduction	          1.2 Dependencies on Other Specifications
+1-3-documentation-conventions-and-terminology	1-introduction	       1.3 Documentation Conventions and Terminology
+ex-foo	xml-schema-part-1-structures-second-edition	 2 Conceptual Framework
+2-1-overview-of-xml-schema	ex-foo	       2.1 Overview of XML Schema
+key-va	ex-foo	          2.2 XML Schema Abstract Data Model
+key-targetNS	key-va	 2.2.1 Type Definition Components
+key-typeDefn	key-targetNS	 2.2.1.1 Type Definition Hierarchy
+key-baseTypeDefinition	key-targetNS	 2.2.1.2 Simple Type Definition
+key-simpleUrType	key-targetNS	 2.2.1.3 Complex Type Definition
+2-2-2-declaration-components	key-va	 2.2.2 Declaration Components
+2-2-2-1-element-declaration	2-2-2-declaration-components	 2.2.2.1 Element Declaration
+2-2-2-2-element-substitution-group	2-2-2-declaration-components	 2.2.2.2 Element Substitution Group
+key-equivalenceClass	2-2-2-declaration-components	 2.2.2.3 Attribute Declaration
+2-2-2-4-notation-declaration	2-2-2-declaration-components	 2.2.2.4 Notation Declaration
+2-2-3-model-group-components	key-va	 2.2.3 Model Group Components
+2-2-3-1-model-group	2-2-3-model-group-components	 2.2.3.1 Model Group
+2-2-3-2-particle	2-2-3-model-group-components	 2.2.3.2 Particle
+key-contentModel	2-2-3-model-group-components	 2.2.3.3 Attribute Use
+2-2-3-4-wildcard	2-2-3-model-group-components	 2.2.3.4 Wildcard
+2-2-4-identity-constraint-definition-components	key-va	 2.2.4 Identity-constraint Definition Components
+2-2-5-group-definition-components	key-va	 2.2.5 Group Definition Components
+2-2-5-1-model-group-definition	2-2-5-group-definition-components	 2.2.5.1 Model Group Definition
+2-2-5-2-attribute-group-definition	2-2-5-group-definition-components	 2.2.5.2 Attribute Group Definition
+2-2-6-annotation-components	key-va	 2.2.6 Annotation Components
+2-3-constraints-and-validation-rules	ex-foo	          2.3 Constraints and Validation Rules
+gloss-sic	ex-foo	          2.4 Conformance
+key-fullyConforming	ex-foo	          2.5 Names and Symbol Spaces
+key-symbolSpace	ex-foo	          2.6 Schema-Related Markup in Documents Being Validated
+2-6-1-xsi-type	key-symbolSpace	 2.6.1 xsi:type
+2-6-2-xsi-nil	key-symbolSpace	 2.6.2 xsi:nil
+2-6-3-xsi-schemalocation-xsi-nonamespaceschemalocation	key-symbolSpace	 2.6.3 xsi:schemaLocation, xsi:noNamespaceSchemaLocation
+2-7-representation-of-schemas-on-the-world-wide-web	ex-foo	       2.7 Representation of Schemas on the World Wide Web
+3-schema-component-details	xml-schema-part-1-structures-second-edition	 3 Schema Component Details
+3-1-introduction	3-schema-component-details	       3.1 Introduction
+3-1-1-components-and-properties	3-1-introduction	 3.1.1 Components and Properties
+key-null	3-1-introduction	 3.1.2 XML Representations of Components
+key-schemaDoc	3-1-introduction	 3.1.3 The Mapping between XML Representations and Components
+key-vv	3-1-introduction	 3.1.4 White Space Normalization during Validation
+key-nv	3-schema-component-details	          3.2 Attribute Declarations
+3-2-1-the-attribute-declaration-schema-component	key-nv	 3.2.1 The Attribute Declaration Schema Component
+a-annotation	key-nv	 3.2.2 XML Representation of Attribute Declaration Schema Components
+element-attribute	key-nv	 3.2.3 Constraints on XML Representations of Attribute Declarations
+src-attribute	key-nv	 3.2.4 Attribute Declaration Validation Rules
+key-svaa	key-nv	 3.2.5 Attribute Declaration Information Set Contributions
+a-schema_default	key-nv	 3.2.6 Constraints on Attribute Declaration Schema Components
+no-xsi	key-nv	 3.2.7 Built-in Attribute Declarations
+xsi.noNamespaceSchemaLocation	3-schema-component-details	          3.3 Element Declarations
+3-3-1-the-element-declaration-schema-component	xsi.noNamespaceSchemaLocation	 3.3.1 The Element Declaration Schema Component
+e-annotation	xsi.noNamespaceSchemaLocation	 3.3.2 XML Representation of Element Declaration Schema Components
+element-element	xsi.noNamespaceSchemaLocation	 3.3.3 Constraints on XML Representations of Element Declarations
+src-element	xsi.noNamespaceSchemaLocation	 3.3.4 Element Declaration Validation Rules
+key-lva	xsi.noNamespaceSchemaLocation	 3.3.5 Element Declaration Information Set Contributions
+e-schema_specified	xsi.noNamespaceSchemaLocation	 3.3.6 Constraints on Element Declaration Schema Components
+key-eq	3-schema-component-details	          3.4 Complex Type Definitions
+3-4-1-the-complex-type-definition-schema-component	key-eq	 3.4.1 The Complex Type Definition Schema Component
+key-ct-final	key-eq	 3.4.2 XML Representation of Complex Type Definitions
+c-mve	key-eq	 3.4.3 Constraints on XML Representations of Complex Type Definitions
+cl-esc	key-eq	 3.4.4 Complex Type Definition Validation Rules
+key-ida	key-eq	 3.4.5 Complex Type Definition Information Set Contributions
+sic-attrDefault	key-eq	 3.4.6 Constraints on Complex Type Definition Schema Components
+no-identity	key-eq	 3.4.7 Built-in Complex Type Definition
+ur-type-itself	3-schema-component-details	          3.5 AttributeUses
+3-5-1-the-attribute-use-schema-component	ur-type-itself	 3.5.1 The Attribute Use Schema Component
+au-value_constraint	ur-type-itself	 3.5.2 XML Representation of Attribute Use Components
+3-5-3-constraints-on-xml-representations-of-attribute-uses	ur-type-itself	 3.5.3 Constraints on XML Representations of Attribute Uses
+3-5-4-attribute-use-validation-rules	ur-type-itself	 3.5.4 Attribute Use Validation Rules
+cvc-au	ur-type-itself	 3.5.5 Attribute Use Information Set Contributions
+3-5-6-constraints-on-attribute-use-schema-components	ur-type-itself	 3.5.6 Constraints on Attribute Use Schema Components
+au-props-correct	3-schema-component-details	          3.6 Attribute Group Definitions
+3-6-1-the-attribute-group-definition-schema-component	au-props-correct	 3.6.1 The Attribute Group Definition Schema Component
+ag-annotation	au-props-correct	 3.6.2 XML Representation of Attribute Group Definition Schema Components
+element-attributeGroup	au-props-correct	 3.6.3 Constraints on XML Representations of Attribute Group Definitions
+src-attribute_group	au-props-correct	 3.6.4 Attribute Group Definition Validation Rules
+3-6-5-attribute-group-definition-information-set-contributions	au-props-correct	 3.6.5 Attribute Group Definition Information Set Contributions
+3-6-6-constraints-on-attribute-group-definition-schema-components	au-props-correct	 3.6.6 Constraints on Attribute Group Definition Schema Components
+ag-props-correct	3-schema-component-details	          3.7 Model Group Definitions
+3-7-1-the-model-group-definition-schema-component	ag-props-correct	 3.7.1 The Model Group Definition Schema Component
+mg-annotation	ag-props-correct	 3.7.2 XML Representation of Model Group Definition Schema Components
+element-group	ag-props-correct	 3.7.3 Constraints on XML Representations of Model Group Definitions
+src-model_group_defn	ag-props-correct	 3.7.4 Model Group Definition Validation Rules
+3-7-5-model-group-definition-information-set-contributions	ag-props-correct	 3.7.5 Model Group Definition Information Set Contributions
+3-7-6-constraints-on-model-group-definition-schema-components	ag-props-correct	 3.7.6 Constraints on Model Group Definition Schema Components
+mgd-props-correct	3-schema-component-details	          3.8 Model Groups
+3-8-1-the-model-group-schema-component	mgd-props-correct	 3.8.1 The Model Group Schema Component
+amg-annotation	mgd-props-correct	 3.8.2 XML Representation of Model Group Schema Components
+element-sequence	mgd-props-correct	 3.8.3 Constraints on XML Representations of Model Groups
+src-model_group	mgd-props-correct	 3.8.4 Model Group Validation Rules
+key-partition	mgd-props-correct	 3.8.5 Model Group Information Set Contributions
+3-8-6-constraints-on-model-group-schema-components	mgd-props-correct	 3.8.6 Constraints on Model Group Schema Components
+cos-choice-range	3-schema-component-details	          3.9 Particles
+3-9-1-the-particle-schema-component	cos-choice-range	 3.9.1 The Particle Schema Component
+term	cos-choice-range	 3.9.2 XML Representation of Particle Components
+3-9-3-constraints-on-xml-representations-of-particles	cos-choice-range	 3.9.3 Constraints on XML Representations of Particles
+3-9-4-particle-validation-rules	cos-choice-range	 3.9.4 Particle Validation Rules
+key-eqd	cos-choice-range	 3.9.5 Particle Information Set Contributions
+3-9-6-constraints-on-particle-schema-components	cos-choice-range	 3.9.6 Constraints on Particle Schema Components
+cd-emptiable	3-schema-component-details	          3.10 Wildcards
+3-10-1-the-wildcard-schema-component	cd-emptiable	 3.10.1 The Wildcard Schema Component
+w-annotation	cd-emptiable	 3.10.2 XML Representation of Wildcard Schema Components
+element-any	cd-emptiable	 3.10.3 Constraints on XML Representations of Wildcards
+src-wildcard	cd-emptiable	 3.10.4 Wildcard Validation Rules
+key-nst	cd-emptiable	 3.10.5 Wildcard Information Set Contributions
+3-10-6-constraints-on-wildcard-schema-components	cd-emptiable	 3.10.6 Constraints on Wildcard Schema Components
+cos-aw-intersect	3-schema-component-details	          3.11 Identity-constraint Definitions
+3-11-1-the-identity-constraint-definition-schema-component	cos-aw-intersect	 3.11.1 The Identity-constraint Definition Schema Component
+rc-annotation	cos-aw-intersect	 3.11.2 XML Representation of Identity-constraint Definition Schema Components
+element-field	cos-aw-intersect	 3.11.3 Constraints on XML Representations of Identity-constraint Definitions
+src-identity-constraint	cos-aw-intersect	 3.11.4 Identity-constraint Definition Validation Rules
+cl-krv	cos-aw-intersect	 3.11.5 Identity-constraint Definition Information Set Contributions
+c-kc	cos-aw-intersect	 3.11.6 Constraints on Identity-constraint Definition Schema Components
+fPath	3-schema-component-details	          3.12 Notation Declarations
+3-12-1-the-notation-declaration-schema-component	fPath	 3.12.1 The Notation Declaration Schema Component
+n-annotation	fPath	 3.12.2 XML Representation of Notation Declaration Schema Components
+element-notation	fPath	 3.12.3 Constraints on XML Representations of Notation Declarations
+src-notation	fPath	 3.12.4 Notation Declaration Validation Rules
+3-12-5-notation-declaration-information-set-contributions	fPath	 3.12.5 Notation Declaration Information Set Contributions
+e-notation_public	fPath	 3.12.6 Constraints on Notation Declaration Schema Components
+n-props-correct	3-schema-component-details	          3.13 Annotations
+3-13-1-the-annotation-schema-component	n-props-correct	 3.13.1 The Annotation Schema Component
+attributes	n-props-correct	 3.13.2 XML Representation of Annotation Schema Components
+element-documentation	n-props-correct	 3.13.3 Constraints on XML Representations of Annotations
+src-annotation	n-props-correct	 3.13.4 Annotation Validation Rules
+3-13-5-annotation-information-set-contributions	n-props-correct	 3.13.5 Annotation Information Set Contributions
+3-13-6-constraints-on-annotation-schema-components	n-props-correct	 3.13.6 Constraints on Annotation Schema Components
+an-props-correct	3-schema-component-details	          3.14 Simple Type Definitions
+3-14-1-non-normative-the-simple-type-definition-schema-component	an-props-correct	 3.14.1 (non-normative) The Simple Type Definition Schema Component
+st-annotation	an-props-correct	 3.14.2 (non-normative) XML Representation of Simple Type Definition Schema Components
+key-exm	an-props-correct	 3.14.3  Constraints on XML Representations of Simple Type Definitions
+src-simple-type	an-props-correct	 3.14.4 Simple Type Definition Validation Rules
+key-vde	an-props-correct	 3.14.5 Simple Type Definition Information Set Contributions
+3-14-6-constraints-on-simple-type-definition-schema-components	an-props-correct	 3.14.6 Constraints on Simple Type Definition Schema Components
+key-facets-restriction	an-props-correct	 3.14.7 Built-in Simple Type Definition
+simple-ur-type-itself	3-schema-component-details	       3.15 Schemas as a Whole
+3-15-1-the-schema-itself	simple-ur-type-itself	 3.15.1 The Schema Itself
+annotations	simple-ur-type-itself	 3.15.2 XML Representations of Schemas
+element-schema	annotations	 3.15.2.1 References to Schema Components
+gloss-NCName	annotations	 3.15.2.2 References to Schema Components from Elsewhere
+3-15-3-constraints-on-xml-representations-of-schemas	simple-ur-type-itself	 3.15.3 Constraints on XML Representations of Schemas
+src-resolve	simple-ur-type-itself	 3.15.4 Validation Rules for Schemas as a Whole
+cvc-resolve-instance	simple-ur-type-itself	 3.15.5 Schema Information Set Contributions
+iib-binding	simple-ur-type-itself	 3.15.6 Constraints on Schemas as a Whole
+c-nmd	xml-schema-part-1-structures-second-edition	 4 Schemas and Namespaces: Access and Composition
+4-1-layer-1-summary-of-the-schema-validity-assessment-core	c-nmd	       4.1 Layer 1: Summary of the Schema-validity Assessment Core
+4-2-layer-2-schema-documents-namespaces-and-composition	c-nmd	          4.2 Layer 2: Schema Documents, Namespaces and Composition
+4-2-1-assembling-a-schema-for-a-single-target-namespace-from-multiple-schema-definition-documents	4-2-layer-2-schema-documents-namespaces-and-composition	 4.2.1 Assembling a schema for a single target namespace from multiple schema definition documents
+c-docham	4-2-layer-2-schema-documents-namespaces-and-composition	 4.2.2 Including modified component definitions
+src-expredef	4-2-layer-2-schema-documents-namespaces-and-composition	 4.2.3 References to schema components across namespaces
+c-ims	c-nmd	       4.3 Layer 3: Schema Document Access and Web-interoperability
+4-3-1-standards-for-representation-of-schemas-and-retrieval-of-schema-documents-on-the-web	c-ims	 4.3.1 Standards for representation of schemas and retrieval of schema documents on the Web
+4-3-2-how-schema-definitions-are-located-on-the-web	c-ims	 4.3.2 How schema definitions are located on the Web
+schema_reference	xml-schema-part-1-structures-second-edition	 5 Schemas and Schema-validity Assessment
+5-1-errors-in-schema-construction-and-structure	schema_reference	       5.1 Errors in Schema Construction and Structure
+5-2-assessing-schema-validity	schema_reference	          5.2 Assessing Schema-Validity
+key-vr	schema_reference	          5.3 Missing Sub-components
+5-4-responsibilities-of-schema-aware-processors	schema_reference	       5.4 Responsibilities of Schema-aware Processors
+a-schema-for-schemas-normative	xml-schema-part-1-structures-second-edition	 A Schema for Schemas (normative)
+b-references-normative	xml-schema-part-1-structures-second-edition	 B References (normative)
+ref-xpointer	xml-schema-part-1-structures-second-edition	 C Outcome Tabulations (normative)
+c-1-validation-rules	ref-xpointer	       C.1 Validation Rules
+c-2-contributions-to-the-post-schema-validation-infoset	ref-xpointer	          C.2 Contributions to the post-schema-validation infoset
+c-3-schema-representation-constraints	ref-xpointer	          C.3 Schema Representation Constraints
+c-4-schema-component-constraints	ref-xpointer	       C.4 Schema Component Constraints
+d-required-information-set-items-and-properties-normative	xml-schema-part-1-structures-second-edition	 D Required Information Set Items and Properties (normative)
+e-schema-components-diagram-non-normative	xml-schema-part-1-structures-second-edition	 E Schema Components Diagram (non-normative)
+compImage	xml-schema-part-1-structures-second-edition	 F Glossary (non-normative)
+g-dtd-for-schemas-non-normative	xml-schema-part-1-structures-second-edition	 G DTD for Schemas (non-normative)
+h-analysis-of-the-unique-particle-attribution-constraint-non-normative	xml-schema-part-1-structures-second-edition	 H Analysis of the Unique Particle Attribution Constraint (non-normative)
+key-overlap	xml-schema-part-1-structures-second-edition	 I References (non-normative)
+ref-xml-data	xml-schema-part-1-structures-second-edition	 J Acknowledgements (non-normative)
+PRODUCTIONS
+PROVISIONS
+g-dtd-for-schemas-non-normative	REQUIRED	--> <!-- If anyAttribute appears in one or more referenced attributeGroups and/or explicitly, the intersection of the permissions is used --> <!ELEMENT %complexContent; ((%annotation;)?, (%restriction;|%extension;))> <!ATTLIST %complexContent; mixed (true|false) #IMPLIED id ID #IMPLIED %complexContentAttrs;> <!-- restriction should use the branch defined above, not the simple one from part2; extension should use the full model --> <!ELEMENT %simpleContent; ((%annotation;)?, (%restriction;|%extension;))> <!ATTLIST %simpleContent; id ID #IMPLIED %simpleContentAttrs;> <!-- restriction should use the simple branch from part2, not the one defined above; extension should have no particle --> <!ELEMENT %extension; ((%annotation;)?, (%particleAndAttrs;))> <!ATTLIST %extension; base %QName; #REQUIRED id ID #IMPLIED %extensionAttrs;> <!-- an element is declared by either: a name and a type (either nested or referenced via the type attribute) or a ref to an existing element declaration --> <!ELEMENT %element; ((%annotation;)?, (%complexType;| %simpleType;)?, (%unique; | %key; | %keyref;)*)> <!-- simpleType or complexType only if no type|ref attribute --> <!-- ref not allowed at top level --> <!ATTLIST %element; name %NCName; #IMPLIED id ID #IMPLIED ref %QName; #IMPLIED type %QName; #IMPLIED minOccurs %nonNegativeInteger; #IMPLIED maxOccurs CDATA #IMPLIED nillable %boolean; #IMPLIED substitutionGroup %QName; #IMPLIED abstract %boolean; #IMPLIED final %complexDerivationSet; #IMPLIED block %blockSet; #IMPLIED default CDATA #IMPLIED fixed CDATA #IMPLIED form %formValues; #IMPLIED %elementAttrs;> <!-- type and ref are mutually exclusive.
+g-dtd-for-schemas-non-normative	REQUIRED	ref iff not top level --> <!-- better reference mechanisms --> <!ELEMENT %unique; ((%annotation;)?, %selector;, (%field;)+)> <!ATTLIST %unique; name %NCName; #REQUIRED id ID #IMPLIED %uniqueAttrs;> <!ELEMENT %key; ((%annotation;)?, %selector;, (%field;)+)> <!ATTLIST %key; name %NCName; #REQUIRED id ID #IMPLIED %keyAttrs;> <!ELEMENT %keyref; ((%annotation;)?, %selector;, (%field;)+)> <!ATTLIST %keyref; name %NCName; #REQUIRED refer %QName; #REQUIRED id ID #IMPLIED %keyrefAttrs;> <!ELEMENT %selector; ((%annotation;)?)> <!ATTLIST %selector; xpath %XPathExpr; #REQUIRED id ID #IMPLIED %selectorAttrs;> <!ELEMENT %field; ((%annotation;)?)> <!ATTLIST %field; xpath %XPathExpr; #REQUIRED id ID #IMPLIED %fieldAttrs;> <!-- Schema combination mechanisms --> <!ELEMENT %include; (%annotation;)?> <!ATTLIST %include; schemaLocation %URIref; #REQUIRED id ID #IMPLIED %includeAttrs;> <!ELEMENT %import; (%annotation;)?> <!ATTLIST %import; namespace %URIref; #IMPLIED schemaLocation %URIref; #IMPLIED id ID #IMPLIED %importAttrs;> <!ELEMENT %redefine; (%annotation; | %simpleType; | %complexType; | %attributeGroup; | %group;)*> <!ATTLIST %redefine; schemaLocation %URIref; #REQUIRED id ID #IMPLIED %redefineAttrs;> <!ELEMENT %notation; (%annotation;)?> <!ATTLIST %notation; name %NCName; #REQUIRED id ID #IMPLIED public CDATA #REQUIRED system %URIref; #IMPLIED %notationAttrs;> <!-- Annotation is either application information or documentation --> <!-- By having these here they are available for datatypes as well as all the structures elements --> <!ELEMENT %annotation; (%appinfo; | %documentation;)*> <!ATTLIST %annotation; %annotationAttrs;> <!-- User must define annotation elements in internal subset for this to work --> <!ELEMENT %appinfo; ANY> <!-- too restrictive --> <!ATTLIST %appinfo; source %URIref; #IMPLIED id ID #IMPLIED %appinfoAttrs;> <!ELEMENT %documentation; ANY> <!-- too restrictive --> <!ATTLIST %documentation; source %URIref; #IMPLIED id ID #IMPLIED xml:lang CDATA #IMPLIED %documentationAttrs;> <!NOTATION XMLSchemaStructures PUBLIC 'structures' 'http://www.w3.org/2001/XMLSchema.xsd' > <!NOTATION XML PUBLIC 'REC-xml-1998-0210' 'http://www.w3.org/TR/1998/REC-xml-19980210' >
+FILE references/REC-xmlschema-2-20041028.html
+SECTIONS
+xml-schema-part-2-datatypes-second-edition		 XML Schema Part 2: Datatypes Second Edition
+w3c-recommendation-28-october-2004	xml-schema-part-2-datatypes-second-edition	 W3C Recommendation 28 October 2004
+w3c-recommendation-2-may-2001-second-edition-28-october-2004	xml-schema-part-2-datatypes-second-edition	 W3C Recommendation 2 May 2001, Second Edition 28 October 2004
+abstract	xml-schema-part-2-datatypes-second-edition	 Abstract
+status-of-this-document	xml-schema-part-2-datatypes-second-edition	 Status of this Document
+table-of-contents	xml-schema-part-2-datatypes-second-edition	 Table of Contents
+appendices	table-of-contents	 Appendices
+1-introduction	xml-schema-part-2-datatypes-second-edition	 1 Introduction
+1-1-purpose	1-introduction	       1.1 Purpose
+1-2-requirements	1-introduction	          1.2 Requirements
+1-3-scope	1-introduction	          1.3 Scope
+1-4-terminology	1-introduction	          1.4 Terminology
+dt-error	1-introduction	       1.5 Constraints and Contributions
+dt-cvc	xml-schema-part-2-datatypes-second-edition	 2 Type System
+2-1-datatype	dt-cvc	       2.1 Datatype
+dt-datatype	dt-cvc	          2.2 Value space
+dt-value-space	dt-cvc	          2.3 Lexical space
+dt-lexical-space	dt-value-space	 2.3.1 Canonical Lexical Representation
+dt-canonical-representation	dt-cvc	          2.4 Facets
+dt-facet	dt-canonical-representation	 2.4.1 Fundamental facets
+dt-fundamental-facet	dt-canonical-representation	 2.4.2 Constraining or Non-fundamental facets
+dt-constraining-facet	dt-cvc	       2.5 Datatype dichotomies
+2-5-1-atomic-vs-list-vs-union-datatypes	dt-constraining-facet	 2.5.1 Atomic vs. list vs. union datatypes
+dt-union	2-5-1-atomic-vs-list-vs-union-datatypes	 2.5.1.1 Atomic datatypes
+2-5-1-2-list-datatypes	2-5-1-atomic-vs-list-vs-union-datatypes	 2.5.1.2 List datatypes
+dt-itemType	2-5-1-atomic-vs-list-vs-union-datatypes	 2.5.1.3 Union datatypes
+dt-memberTypes	dt-constraining-facet	 2.5.2 Primitive vs. derived datatypes
+dt-anySimpleType	dt-memberTypes	 2.5.2.1 Derived by restriction
+dt-basetype	dt-memberTypes	 2.5.2.2 Derived by list
+2-5-2-3-derived-by-union	dt-memberTypes	 2.5.2.3 Derived by union
+2-5-3-built-in-vs-user-derived-datatypes	dt-constraining-facet	 2.5.3 Built-in vs. user-derived datatypes
+dt-user-derived	xml-schema-part-2-datatypes-second-edition	 3 Built-in datatypes
+typeImage	dt-user-derived	       3.1 Namespace considerations
+3-2-primitive-datatypes	dt-user-derived	          3.2 Primitive datatypes
+3-2-1-string	3-2-primitive-datatypes	 3.2.1 string
+dt-string	3-2-1-string	 3.2.1.1 Constraining facets
+3-2-1-2-derived-datatypes	3-2-1-string	 3.2.1.2 Derived datatypes
+3-2-2-boolean	3-2-primitive-datatypes	 3.2.2 boolean
+dt-boolean	3-2-2-boolean	 3.2.2.1 Lexical representation
+3-2-2-2-canonical-representation	3-2-2-boolean	 3.2.2.2 Canonical representation
+3-2-2-3-constraining-facets	3-2-2-boolean	 3.2.2.3 Constraining facets
+3-2-3-decimal	3-2-primitive-datatypes	 3.2.3 decimal
+dt-decimal	3-2-3-decimal	 3.2.3.1 Lexical representation
+3-2-3-2-canonical-representation	3-2-3-decimal	 3.2.3.2 Canonical representation
+3-2-3-3-constraining-facets	3-2-3-decimal	 3.2.3.3 Constraining facets
+3-2-3-4-derived-datatypes	3-2-3-decimal	 3.2.3.4 Derived datatypes
+3-2-4-float	3-2-primitive-datatypes	 3.2.4 float
+dt-float	3-2-4-float	 3.2.4.1 Lexical representation
+3-2-4-2-canonical-representation	3-2-4-float	 3.2.4.2 Canonical representation
+3-2-4-3-constraining-facets	3-2-4-float	 3.2.4.3 Constraining facets
+3-2-5-double	3-2-primitive-datatypes	 3.2.5 double
+dt-double	3-2-5-double	 3.2.5.1 Lexical representation
+3-2-5-2-canonical-representation	3-2-5-double	 3.2.5.2 Canonical representation
+3-2-5-3-constraining-facets	3-2-5-double	 3.2.5.3 Constraining facets
+3-2-6-duration	3-2-primitive-datatypes	 3.2.6 duration
+year-sec-conformance	3-2-6-duration	 3.2.6.1 Lexical representation
+3-2-6-2-order-relation-on-duration	3-2-6-duration	 3.2.6.2 Order relation on duration
+3-2-6-3-facet-comparison-for-durations	3-2-6-duration	 3.2.6.3 Facet Comparison for durations
+3-2-6-4-totally-ordered-durations	3-2-6-duration	 3.2.6.4 Totally ordered durations
+3-2-6-5-constraining-facets	3-2-6-duration	 3.2.6.5 Constraining facets
+3-2-7-datetime	3-2-primitive-datatypes	 3.2.7 dateTime
+year-zero	3-2-7-datetime	 3.2.7.1 Lexical representation
+3-2-7-2-canonical-representation	3-2-7-datetime	 3.2.7.2 Canonical representation
+3-2-7-3-timezones	3-2-7-datetime	 3.2.7.3 Timezones
+3-2-7-4-order-relation-on-datetime	3-2-7-datetime	 3.2.7.4 Order relation on dateTime
+3-2-7-5-totally-ordered-datetimes	3-2-7-datetime	 3.2.7.5 Totally ordered dateTimes
+3-2-7-6-constraining-facets	3-2-7-datetime	 3.2.7.6 Constraining facets
+3-2-8-time	3-2-primitive-datatypes	 3.2.8 time
+dt-time	3-2-8-time	 3.2.8.1 Lexical representation
+3-2-8-2-canonical-representation	3-2-8-time	 3.2.8.2 Canonical representation
+3-2-8-3-constraining-facets	3-2-8-time	 3.2.8.3 Constraining facets
+3-2-9-date	3-2-primitive-datatypes	 3.2.9 date
+recoverable-timezone	3-2-9-date	 3.2.9.1 Lexical representation
+3-2-9-2-canonical-representation	3-2-9-date	 3.2.9.2 Canonical representation
+3-2-10-gyearmonth	3-2-primitive-datatypes	 3.2.10 gYearMonth
+dt-gYearMonth	3-2-10-gyearmonth	 3.2.10.1 Lexical representation
+3-2-10-2-constraining-facets	3-2-10-gyearmonth	 3.2.10.2 Constraining facets
+3-2-11-gyear	3-2-primitive-datatypes	 3.2.11 gYear
+dt-gYear	3-2-11-gyear	 3.2.11.1 Lexical representation
+3-2-11-2-constraining-facets	3-2-11-gyear	 3.2.11.2 Constraining facets
+3-2-12-gmonthday	3-2-primitive-datatypes	 3.2.12 gMonthDay
+dt-gMonthDay	3-2-12-gmonthday	 3.2.12.1 Lexical representation
+3-2-12-2-constraining-facets	3-2-12-gmonthday	 3.2.12.2 Constraining facets
+3-2-13-gday	3-2-primitive-datatypes	 3.2.13 gDay
+dt-gDay	3-2-13-gday	 3.2.13.1 Lexical representation
+3-2-13-2-constraining-facets	3-2-13-gday	 3.2.13.2 Constraining facets
+3-2-14-gmonth	3-2-primitive-datatypes	 3.2.14 gMonth
+dt-gMonth	3-2-14-gmonth	 3.2.14.1 Lexical representation
+3-2-14-2-constraining-facets	3-2-14-gmonth	 3.2.14.2 Constraining facets
+3-2-15-hexbinary	3-2-primitive-datatypes	 3.2.15 hexBinary
+dt-hexBinary	3-2-15-hexbinary	 3.2.15.1 Lexical Representation
+3-2-15-2-canonical-representation	3-2-15-hexbinary	 3.2.15.2 Canonical Representation
+3-2-15-3-constraining-facets	3-2-15-hexbinary	 3.2.15.3 Constraining facets
+3-2-16-base64binary	3-2-primitive-datatypes	 3.2.16 base64Binary
+dt-base64Binary	3-2-16-base64binary	 3.2.16.1 Constraining facets
+3-2-17-anyuri	3-2-primitive-datatypes	 3.2.17 anyURI
+dt-anyURI	3-2-17-anyuri	 3.2.17.1 Lexical representation
+3-2-17-2-constraining-facets	3-2-17-anyuri	 3.2.17.2 Constraining facets
+3-2-18-qname	3-2-primitive-datatypes	 3.2.18 QName
+dt-QName	3-2-18-qname	 3.2.18.1 Constraining facets
+3-2-19-notation	3-2-primitive-datatypes	 3.2.19 NOTATION
+enumeration-required-notation	3-2-19-notation	 3.2.19.1 Constraining facets
+3-3-derived-datatypes	dt-user-derived	       3.3 Derived datatypes
+3-3-1-normalizedstring	3-3-derived-datatypes	 3.3.1 normalizedString
+dt-normalizedString	3-3-1-normalizedstring	 3.3.1.1 Constraining facets
+3-3-1-2-derived-datatypes	3-3-1-normalizedstring	 3.3.1.2 Derived datatypes
+3-3-2-token	3-3-derived-datatypes	 3.3.2 token
+dt-token	3-3-2-token	 3.3.2.1 Constraining facets
+3-3-2-2-derived-datatypes	3-3-2-token	 3.3.2.2 Derived datatypes
+3-3-3-language	3-3-derived-datatypes	 3.3.3 language
+dt-language	3-3-3-language	 3.3.3.1 Constraining facets
+3-3-4-nmtoken	3-3-derived-datatypes	 3.3.4 NMTOKEN
+dt-NMTOKEN	3-3-4-nmtoken	 3.3.4.1 Constraining facets
+3-3-4-2-derived-datatypes	3-3-4-nmtoken	 3.3.4.2 Derived datatypes
+3-3-5-nmtokens	3-3-derived-datatypes	 3.3.5 NMTOKENS
+dt-NMTOKENS	3-3-5-nmtokens	 3.3.5.1 Constraining facets
+3-3-6-name	3-3-derived-datatypes	 3.3.6 Name
+dt-Name	3-3-6-name	 3.3.6.1 Constraining facets
+3-3-6-2-derived-datatypes	3-3-6-name	 3.3.6.2 Derived datatypes
+3-3-7-ncname	3-3-derived-datatypes	 3.3.7 NCName
+dt-NCName	3-3-7-ncname	 3.3.7.1 Constraining facets
+3-3-7-2-derived-datatypes	3-3-7-ncname	 3.3.7.2 Derived datatypes
+3-3-8-id	3-3-derived-datatypes	 3.3.8 ID
+dt-ID	3-3-8-id	 3.3.8.1 Constraining facets
+3-3-9-idref	3-3-derived-datatypes	 3.3.9 IDREF
+dt-IDREF	3-3-9-idref	 3.3.9.1 Constraining facets
+3-3-9-2-derived-datatypes	3-3-9-idref	 3.3.9.2 Derived datatypes
+3-3-10-idrefs	3-3-derived-datatypes	 3.3.10 IDREFS
+dt-IDREFS	3-3-10-idrefs	 3.3.10.1 Constraining facets
+3-3-11-entity	3-3-derived-datatypes	 3.3.11 ENTITY
+dt-ENTITY	3-3-11-entity	 3.3.11.1 Constraining facets
+3-3-11-2-derived-datatypes	3-3-11-entity	 3.3.11.2 Derived datatypes
+3-3-12-entities	3-3-derived-datatypes	 3.3.12 ENTITIES
+dt-ENTITIES	3-3-12-entities	 3.3.12.1 Constraining facets
+3-3-13-integer	3-3-derived-datatypes	 3.3.13 integer
+dt-integer	3-3-13-integer	 3.3.13.1 Lexical representation
+3-3-13-2-canonical-representation	3-3-13-integer	 3.3.13.2 Canonical representation
+3-3-13-3-constraining-facets	3-3-13-integer	 3.3.13.3 Constraining facets
+3-3-13-4-derived-datatypes	3-3-13-integer	 3.3.13.4 Derived datatypes
+3-3-14-nonpositiveinteger	3-3-derived-datatypes	 3.3.14 nonPositiveInteger
+dt-nonPositiveInteger	3-3-14-nonpositiveinteger	 3.3.14.1 Lexical representation
+3-3-14-2-canonical-representation	3-3-14-nonpositiveinteger	 3.3.14.2 Canonical representation
+3-3-14-3-constraining-facets	3-3-14-nonpositiveinteger	 3.3.14.3 Constraining facets
+3-3-14-4-derived-datatypes	3-3-14-nonpositiveinteger	 3.3.14.4 Derived datatypes
+3-3-15-negativeinteger	3-3-derived-datatypes	 3.3.15 negativeInteger
+dt-negativeInteger	3-3-15-negativeinteger	 3.3.15.1 Lexical representation
+3-3-15-2-canonical-representation	3-3-15-negativeinteger	 3.3.15.2 Canonical representation
+3-3-15-3-constraining-facets	3-3-15-negativeinteger	 3.3.15.3 Constraining facets
+3-3-16-long	3-3-derived-datatypes	 3.3.16 long
+dt-long	3-3-16-long	 3.3.16.1 Lexical representation
+3-3-16-2-canonical-representation	3-3-16-long	 3.3.16.2 Canonical representation
+3-3-16-3-constraining-facets	3-3-16-long	 3.3.16.3 Constraining facets
+3-3-16-4-derived-datatypes	3-3-16-long	 3.3.16.4 Derived datatypes
+3-3-17-int	3-3-derived-datatypes	 3.3.17 int
+dt-int	3-3-17-int	 3.3.17.1 Lexical representation
+3-3-17-2-canonical-representation	3-3-17-int	 3.3.17.2 Canonical representation
+3-3-17-3-constraining-facets	3-3-17-int	 3.3.17.3 Constraining facets
+3-3-17-4-derived-datatypes	3-3-17-int	 3.3.17.4 Derived datatypes
+3-3-18-short	3-3-derived-datatypes	 3.3.18 short
+dt-short	3-3-18-short	 3.3.18.1 Lexical representation
+3-3-18-2-canonical-representation	3-3-18-short	 3.3.18.2 Canonical representation
+3-3-18-3-constraining-facets	3-3-18-short	 3.3.18.3 Constraining facets
+3-3-18-4-derived-datatypes	3-3-18-short	 3.3.18.4 Derived datatypes
+3-3-19-byte	3-3-derived-datatypes	 3.3.19 byte
+dt-byte	3-3-19-byte	 3.3.19.1 Lexical representation
+3-3-19-2-canonical-representation	3-3-19-byte	 3.3.19.2 Canonical representation
+3-3-19-3-constraining-facets	3-3-19-byte	 3.3.19.3 Constraining facets
+3-3-20-nonnegativeinteger	3-3-derived-datatypes	 3.3.20 nonNegativeInteger
+dt-nonNegativeInteger	3-3-20-nonnegativeinteger	 3.3.20.1 Lexical representation
+3-3-20-2-canonical-representation	3-3-20-nonnegativeinteger	 3.3.20.2 Canonical representation
+3-3-20-3-constraining-facets	3-3-20-nonnegativeinteger	 3.3.20.3 Constraining facets
+3-3-20-4-derived-datatypes	3-3-20-nonnegativeinteger	 3.3.20.4 Derived datatypes
+3-3-21-unsignedlong	3-3-derived-datatypes	 3.3.21 unsignedLong
+dt-unsignedLong	3-3-21-unsignedlong	 3.3.21.1 Lexical representation
+3-3-21-2-canonical-representation	3-3-21-unsignedlong	 3.3.21.2 Canonical representation
+3-3-21-3-constraining-facets	3-3-21-unsignedlong	 3.3.21.3 Constraining facets
+3-3-21-4-derived-datatypes	3-3-21-unsignedlong	 3.3.21.4 Derived datatypes
+3-3-22-unsignedint	3-3-derived-datatypes	 3.3.22 unsignedInt
+dt-unsignedInt	3-3-22-unsignedint	 3.3.22.1 Lexical representation
+3-3-22-2-canonical-representation	3-3-22-unsignedint	 3.3.22.2 Canonical representation
+3-3-22-3-constraining-facets	3-3-22-unsignedint	 3.3.22.3 Constraining facets
+3-3-22-4-derived-datatypes	3-3-22-unsignedint	 3.3.22.4 Derived datatypes
+3-3-23-unsignedshort	3-3-derived-datatypes	 3.3.23 unsignedShort
+dt-unsignedShort	3-3-23-unsignedshort	 3.3.23.1 Lexical representation
+3-3-23-2-canonical-representation	3-3-23-unsignedshort	 3.3.23.2 Canonical representation
+3-3-23-3-constraining-facets	3-3-23-unsignedshort	 3.3.23.3 Constraining facets
+3-3-23-4-derived-datatypes	3-3-23-unsignedshort	 3.3.23.4 Derived datatypes
+3-3-24-unsignedbyte	3-3-derived-datatypes	 3.3.24 unsignedByte
+dt-unsignedByte	3-3-24-unsignedbyte	 3.3.24.1 Lexical representation
+3-3-24-2-canonical-representation	3-3-24-unsignedbyte	 3.3.24.2 Canonical representation
+3-3-24-3-constraining-facets	3-3-24-unsignedbyte	 3.3.24.3 Constraining facets
+3-3-25-positiveinteger	3-3-derived-datatypes	 3.3.25 positiveInteger
+dt-positiveInteger	3-3-25-positiveinteger	 3.3.25.1 Lexical representation
+3-3-25-2-canonical-representation	3-3-25-positiveinteger	 3.3.25.2 Canonical representation
+3-3-25-3-constraining-facets	3-3-25-positiveinteger	 3.3.25.3 Constraining facets
+4-datatype-components	xml-schema-part-2-datatypes-second-edition	 4 Datatype components
+4-1-simple-type-definition	4-datatype-components	       4.1 Simple Type Definition
+4-1-1-the-simple-type-definition-schema-component	4-1-simple-type-definition	 4.1.1 The Simple Type Definition Schema Component
+defn-annotation	4-1-simple-type-definition	 4.1.2 XML Representation of Simple Type Definition Schema Components
+element-simpleType	defn-annotation	 4.1.2.1 Derivation by restriction
+element-restriction	defn-annotation	 4.1.2.2 Derivation by list
+element-list	defn-annotation	 4.1.2.3 Derivation by union
+element-union	4-1-simple-type-definition	 4.1.3 Constraints on XML Representation of Simple Type Definition
+src-union-memberTypes-or-simpleTypes	4-1-simple-type-definition	 4.1.4 Simple Type Definition Validation Rules
+cvc-datatype-valid	4-1-simple-type-definition	 4.1.5 Constraints on Simple Type Definition Schema Components
+cos-no-circular-unions	4-1-simple-type-definition	 4.1.6 Simple Type Definition for anySimpleType
+anySimpleType-variety	4-datatype-components	          4.2 Fundamental Facets
+4-2-1-equal	anySimpleType-variety	 4.2.1 equal
+4-2-2-ordered	anySimpleType-variety	 4.2.2 ordered
+dt-total-order	4-2-2-ordered	 4.2.2.1 The ordered Schema Component
+ordered-value	anySimpleType-variety	 4.2.3 bounded
+dt-bounded	ordered-value	 4.2.3.1 The bounded Schema Component
+bounded-value	anySimpleType-variety	 4.2.4 cardinality
+dt-cardinality	bounded-value	 4.2.4.1 The cardinality Schema Component
+cardinality-value	anySimpleType-variety	 4.2.5 numeric
+dt-non-numeric	cardinality-value	 4.2.5.1 The numeric Schema Component
+numeric-value	4-datatype-components	       4.3 Constraining Facets
+4-3-1-length	numeric-value	 4.3.1 length
+dt-length	4-3-1-length	 4.3.1.1 The length Schema Component
+length-annotation	4-3-1-length	 4.3.1.2 XML Representation of length Schema Components
+element-length	4-3-1-length	 4.3.1.3 length Validation Rules
+cvc-length-valid	4-3-1-length	 4.3.1.4 Constraints on length Schema Components
+length-valid-restriction	numeric-value	 4.3.2 minLength
+dt-minLength	length-valid-restriction	 4.3.2.1 The minLength Schema Component
+minLength-annotation	length-valid-restriction	 4.3.2.2 XML Representation of minLength Schema Component
+element-minLength	length-valid-restriction	 4.3.2.3 minLength Validation Rules
+cvc-minLength-valid	length-valid-restriction	 4.3.2.4 Constraints on minLength Schema Components
+minLength-valid-restriction	numeric-value	 4.3.3 maxLength
+dt-maxLength	minLength-valid-restriction	 4.3.3.1 The maxLength Schema Component
+maxLength-annotation	minLength-valid-restriction	 4.3.3.2 XML Representation of maxLength Schema Components
+element-maxLength	minLength-valid-restriction	 4.3.3.3 maxLength Validation Rules
+cvc-maxLength-valid	minLength-valid-restriction	 4.3.3.4 Constraints on maxLength Schema Components
+maxLength-valid-restriction	numeric-value	 4.3.4 pattern
+dt-pattern	maxLength-valid-restriction	 4.3.4.1 The pattern Schema Component
+pattern-annotation	maxLength-valid-restriction	 4.3.4.2 XML Representation of pattern Schema Components
+element-pattern	maxLength-valid-restriction	 4.3.4.3 Constraints on XML Representation of pattern
+src-multiple-patterns	maxLength-valid-restriction	 4.3.4.4 pattern Validation Rules
+cvc-pattern-valid	numeric-value	 4.3.5 enumeration
+dt-enumeration	cvc-pattern-valid	 4.3.5.1 The enumeration Schema Component
+enumeration-annotation	cvc-pattern-valid	 4.3.5.2 XML Representation of enumeration Schema Components
+element-enumeration	cvc-pattern-valid	 4.3.5.3 Constraints on XML Representation of enumeration
+src-multiple-enumerations	cvc-pattern-valid	 4.3.5.4 enumeration Validation Rules
+cvc-enumeration-valid	cvc-pattern-valid	 4.3.5.5 Constraints on enumeration Schema Components
+enumeration-valid-restriction	numeric-value	 4.3.6 whiteSpace
+dt-whiteSpace	enumeration-valid-restriction	 4.3.6.1 The whiteSpace Schema Component
+whiteSpace-annotation	enumeration-valid-restriction	 4.3.6.2 XML Representation of whiteSpace Schema Components
+element-whiteSpace	enumeration-valid-restriction	 4.3.6.3 whiteSpace Validation Rules
+4-3-6-4-constraints-on-whitespace-schema-components	enumeration-valid-restriction	 4.3.6.4 Constraints on whiteSpace Schema Components
+whiteSpace-valid-restriction	numeric-value	 4.3.7 maxInclusive
+dt-maxInclusive	whiteSpace-valid-restriction	 4.3.7.1 The maxInclusive Schema Component
+maxInclusive-annotation	whiteSpace-valid-restriction	 4.3.7.2 XML Representation of maxInclusive Schema Components
+element-maxInclusive	whiteSpace-valid-restriction	 4.3.7.3 maxInclusive Validation Rules
+cvc-maxInclusive-valid	whiteSpace-valid-restriction	 4.3.7.4 Constraints on maxInclusive Schema Components
+maxInclusive-valid-restriction	numeric-value	 4.3.8 maxExclusive
+dt-maxExclusive	maxInclusive-valid-restriction	 4.3.8.1 The maxExclusive Schema Component
+maxExclusive-annotation	maxInclusive-valid-restriction	 4.3.8.2 XML Representation of maxExclusive Schema Components
+element-maxExclusive	maxInclusive-valid-restriction	 4.3.8.3 maxExclusive Validation Rules
+cvc-maxExclusive-valid	maxInclusive-valid-restriction	 4.3.8.4 Constraints on maxExclusive Schema Components
+maxExclusive-valid-restriction	numeric-value	 4.3.9 minExclusive
+dt-minExclusive	maxExclusive-valid-restriction	 4.3.9.1 The minExclusive Schema Component
+minExclusive-annotation	maxExclusive-valid-restriction	 4.3.9.2 XML Representation of minExclusive Schema Components
+element-minExclusive	maxExclusive-valid-restriction	 4.3.9.3 minExclusive Validation Rules
+cvc-minExclusive-valid	maxExclusive-valid-restriction	 4.3.9.4 Constraints on minExclusive Schema Components
+minExclusive-valid-restriction	numeric-value	 4.3.10 minInclusive
+dt-minInclusive	minExclusive-valid-restriction	 4.3.10.1 The minInclusive Schema Component
+minInclusive-annotation	minExclusive-valid-restriction	 4.3.10.2 XML Representation of minInclusive Schema Components
+element-minInclusive	minExclusive-valid-restriction	 4.3.10.3 minInclusive Validation Rules
+cvc-minInclusive-valid	minExclusive-valid-restriction	 4.3.10.4 Constraints on minInclusive Schema Components
+minInclusive-valid-restriction	numeric-value	 4.3.11 totalDigits
+dt-totalDigits	minInclusive-valid-restriction	 4.3.11.1 The totalDigits Schema Component
+totalDigits-annotation	minInclusive-valid-restriction	 4.3.11.2 XML Representation of totalDigits Schema Components
+element-totalDigits	minInclusive-valid-restriction	 4.3.11.3 totalDigits Validation Rules
+cvc-totalDigits-valid	minInclusive-valid-restriction	 4.3.11.4 Constraints on totalDigits Schema Components
+totalDigits-valid-restriction	numeric-value	 4.3.12 fractionDigits
+dt-fractionDigits	totalDigits-valid-restriction	 4.3.12.1 The fractionDigits Schema Component
+fractionDigits-annotation	totalDigits-valid-restriction	 4.3.12.2 XML Representation of fractionDigits Schema Components
+element-fractionDigits	totalDigits-valid-restriction	 4.3.12.3 fractionDigits Validation Rules
+cvc-fractionDigits-valid	totalDigits-valid-restriction	 4.3.12.4 Constraints on fractionDigits Schema Components
+fractionDigits-valid-restriction	xml-schema-part-2-datatypes-second-edition	 5 Conformance
+dt-interchange	xml-schema-part-2-datatypes-second-edition	 A Schema for Datatype Definitions (normative)
+b-dtd-for-datatype-definitions-non-normative	xml-schema-part-2-datatypes-second-edition	 B DTD for Datatype Definitions (non-normative)
+c-datatypes-and-facets	xml-schema-part-2-datatypes-second-edition	 C Datatypes and Facets
+c-1-fundamental-facets	c-datatypes-and-facets	    C.1 Fundamental Facets
+d-iso-8601-date-and-time-formats	xml-schema-part-2-datatypes-second-edition	 D ISO 8601 Date and Time Formats
+d-1-iso-8601-conventions	d-iso-8601-date-and-time-formats	       D.1 ISO 8601 Conventions
+d-2-truncated-and-reduced-formats	d-iso-8601-date-and-time-formats	          D.2 Truncated and Reduced Formats
+d-3-deviations-from-iso-8601-formats	d-iso-8601-date-and-time-formats	       D.3 Deviations from ISO 8601 Formats
+d-3-1-sign-allowed	d-3-deviations-from-iso-8601-formats	 D.3.1 Sign Allowed
+d-3-2-no-year-zero	d-3-deviations-from-iso-8601-formats	 D.3.2 No Year Zero
+d-3-3-more-than-9999-years	d-3-deviations-from-iso-8601-formats	 D.3.3 More Than 9999 Years
+d-3-4-time-zone-permitted	d-3-deviations-from-iso-8601-formats	 D.3.4 Time zone permitted
+e-adding-durations-to-datetimes	xml-schema-part-2-datatypes-second-edition	 E Adding durations to dateTimes
+e-1-algorithm	e-adding-durations-to-datetimes	       E.1 Algorithm
+e-2-commutativity-and-associativity	e-adding-durations-to-datetimes	       E.2 Commutativity and Associativity
+f-regular-expressions	xml-schema-part-2-datatypes-second-edition	 F Regular Expressions
+nt-Char	f-regular-expressions	    F.1 Character Classes
+nt-XmlCharIncDash	nt-Char	 F.1.1 Character Class Escapes
+nt-WildcardEsc	xml-schema-part-2-datatypes-second-edition	 G Glossary (non-normative)
+h-references	xml-schema-part-2-datatypes-second-edition	 H References
+h-1-normative	h-references	       H.1 Normative
+schema-requirements	h-references	       H.2 Non-normative
+XSL	xml-schema-part-2-datatypes-second-edition	 I Acknowledgements (non-normative)
+PRODUCTIONS
+PROVISIONS
+dt-interchange	REQUIRED	<!DOCTYPE xs:schema PUBLIC "-//W3C//DTD XMLSCHEMA 200102//EN" "XMLSchema.dtd" [ <!-- keep this schema XML1.0 DTD valid --> <!ENTITY % schemaAttrs 'xmlns:hfp CDATA #IMPLIED'> <!ELEMENT hfp:hasFacet EMPTY> <!ATTLIST hfp:hasFacet name NMTOKEN #REQUIRED> <!ELEMENT hfp:hasProperty EMPTY> <!ATTLIST hfp:hasProperty name NMTOKEN #REQUIRED value CDATA #REQUIRED> <!-- Make sure that processors that do not read the external subset will know about the various IDs we declare --> <!ATTLIST xs:simpleType id ID #IMPLIED> <!ATTLIST xs:maxExclusive id ID #IMPLIED> <!ATTLIST xs:minExclusive id ID #IMPLIED> <!ATTLIST xs:maxInclusive id ID #IMPLIED> <!ATTLIST xs:minInclusive id ID #IMPLIED> <!ATTLIST xs:totalDigits id ID #IMPLIED> <!ATTLIST xs:fractionDigits id ID #IMPLIED> <!ATTLIST xs:length id ID #IMPLIED> <!ATTLIST xs:minLength id ID #IMPLIED> <!ATTLIST xs:maxLength id ID #IMPLIED> <!ATTLIST xs:enumeration id ID #IMPLIED> <!ATTLIST xs:pattern id ID #IMPLIED> <!ATTLIST xs:appinfo id ID #IMPLIED> <!ATTLIST xs:documentation id ID #IMPLIED> <!ATTLIST xs:list id ID #IMPLIED> <!ATTLIST xs:union id ID #IMPLIED> ]> <?xml version='1.0'?> <xs:schema xmlns:hfp="http://www.w3.org/2001/XMLSchema-hasFacetAndProperty" xmlns:xs="http://www.w3.org/2001/XMLSchema" blockDefault="#all" elementFormDefault="qualified" xml:lang="en" targetNamespace="http://www.w3.org/2001/XMLSchema" version="Id: datatypes.xsd,v 1.4 2004/05/29 10:26:33 ht Exp "> <xs:annotation> <xs:documentation source="../datatypes/datatypes-with-errata.html"> The schema corresponding to this document is normative, with respect to the syntactic constraints it expresses in the XML Schema language.
+b-dtd-for-datatype-definitions-non-normative	REQUIRED	--> <!ENTITY % minBound "(%minInclusive; | %minExclusive;)"> <!ENTITY % maxBound "(%maxInclusive; | %maxExclusive;)"> <!ENTITY % bounds "%minBound; | %maxBound;"> <!ENTITY % numeric "%totalDigits; | %fractionDigits;"> <!ENTITY % ordered "%bounds; | %numeric;"> <!ENTITY % unordered "%pattern; | %enumeration; | %whiteSpace; | %length; | %maxLength; | %minLength;"> <!ENTITY % facet "%ordered; | %unordered;"> <!ENTITY % facetAttr "value CDATA #REQUIRED id ID #IMPLIED"> <!ENTITY % fixedAttr "fixed %boolean; #IMPLIED"> <!ENTITY % facetModel "(%annotation;)?"> <!ELEMENT %simpleType; ((%annotation;)?, (%restriction; | %list; | %union;))> <!ATTLIST %simpleType; name %NCName; #IMPLIED final %simpleDerivationSet; #IMPLIED id ID #IMPLIED %simpleTypeAttrs;> <!-- name is required at top level --> <!ELEMENT %restriction; ((%annotation;)?, (%restriction1; | ((%simpleType;)?,(%facet;)*)), (%attrDecls;))> <!ATTLIST %restriction; base %QName; #IMPLIED id ID #IMPLIED %restrictionAttrs;> <!-- base and simpleType child are mutually exclusive, one is required.

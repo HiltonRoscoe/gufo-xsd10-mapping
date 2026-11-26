@@ -1,0 +1,141 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#clauses> a owl:Ontology ;
+    dc:title "gUFO-XSD 1.0 mapping clause manifest"@en ;
+    rdfs:comment "Leaves of this mapping. Not part of the reasoned ontology. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. This file does not import that vocabulary."@en .
+
+xsd10:Clause-part2 a cov:Clause ;
+    cov:clauseNumber "part2" ;
+    cov:clauseTitle "Part 2 Datatypes Second Edition"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "Part 2 Datatypes"@en .
+
+xsd10:Clause-2_5_2 a cov:Clause ;
+    cov:parentClause xsd10:Clause-part2 ;
+    cov:clauseNumber "2.5.2" ;
+    cov:clauseTitle "Primitive versus derived datatypes"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "2.5.2 Primitive versus derived"@en .
+
+xsd10:Clause-3_2_9 a cov:Clause ;
+    cov:parentClause xsd10:Clause-part2 ;
+    cov:clauseNumber "3.2.9" ;
+    cov:clauseTitle "date"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.9 date"@en .
+
+xsd10:Clause-3_2_17 a cov:Clause ;
+    cov:parentClause xsd10:Clause-part2 ;
+    cov:clauseNumber "3.2.17" ;
+    cov:clauseTitle "anyURI"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.17 anyURI"@en .
+
+xsd10:Clause-3_2_18 a cov:Clause ;
+    cov:parentClause xsd10:Clause-part2 ;
+    cov:clauseNumber "3.2.18" ;
+    cov:clauseTitle "QName"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.18 QName"@en .
+
+xsd10:Clause-part1 a cov:Clause ;
+    cov:clauseNumber "part1" ;
+    cov:clauseTitle "Part 1 Structures Second Edition"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "Part 1 Structures"@en .
+
+xsd10:Clause-2_2 a cov:Clause ;
+    cov:parentClause xsd10:Clause-part1 ;
+    cov:clauseNumber "2.2" ;
+    cov:clauseTitle "XML Schema abstract data model"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "2.2 Abstract data model"@en .
+
+xsd10:Clause-11-only a cov:Clause ;
+    cov:clauseNumber "11-only" ;
+    cov:clauseTitle "Constructs that exist only in XSD 1.1"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "XSD 1.1 only"@en .
+
+xsd10:Clause-11s-3_12 a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11s-3.12" ;
+    cov:clauseTitle "Type alternatives"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11s-3.12 Type alternatives"@en .
+
+xsd10:Clause-11s-3_13 a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11s-3.13" ;
+    cov:clauseTitle "Assertions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11s-3.13 Assertions"@en .
+
+xsd10:Clause-11s-open-content a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11s-open-content" ;
+    cov:clauseTitle "Open content"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11s-open-content Open content"@en .
+
+xsd10:Clause-11d-anyAtomicType a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11d-anyAtomicType" ;
+    cov:clauseTitle "anyAtomicType"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11d-anyAtomicType"@en .
+
+xsd10:Clause-11d-new-builtins a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11d-new-builtins" ;
+    cov:clauseTitle "yearMonthDuration, dayTimeDuration, and dateTimeStamp"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11d-new-builtins"@en .
+
+xsd10:Clause-11d-4_3_13 a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11d-4.3.13" ;
+    cov:clauseTitle "Assertion facet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11d-4.3.13 Assertion facet"@en .
+
+xsd10:Clause-11d-explicitTimezone a cov:Clause ;
+    cov:parentClause xsd10:Clause-11-only ;
+    cov:clauseNumber "11d-explicitTimezone" ;
+    cov:clauseTitle "explicitTimezone facet"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "11d-explicitTimezone"@en .
