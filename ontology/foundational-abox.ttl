@@ -1,0 +1,10 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xsd10#> ,
+            <http://purl.org/nemo/gufo#> ,
+            <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XSD 1.0 mapping spine examples"@en ;
+    rdfs:comment "Spine examples. Domain individuals are in ontology/deltas-abox.ttl. This file stays empty of them so the spine declares no domain class."@en .

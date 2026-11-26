@@ -1,0 +1,200 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Decisions before any axiom. docs/clause-map.md is the clause map.
+# No import of https://hiltonroscoe.com/ns/gufo/xsdstr# or
+# https://hiltonroscoe.com/ns/gufo/xsddt#. No subclass of a class in either
+# namespace. No import of https://hiltonroscoe.com/ns/gufo/coverage# or
+# https://hiltonroscoe.com/ns/gufo/citation#. markup:alignsWith is not used
+# in this module and is not redeclared.
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#deltas> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xsd10#> ,
+            <http://purl.org/nemo/gufo#> ,
+            <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XSD 1.0 mapping deltas"@en ;
+    rdfs:comment "Local classes for 1.0 axioms that are false of the 1.1 owner class. Alignment is ontology/alignment.ttl."@en .
+
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+# ---------------------------------------------------------------------------
+# Derivation bases. Witnesses, not datatypes, not 1.1 classes.
+# ---------------------------------------------------------------------------
+
+xsd10:DerivationBase a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "derivation base"@en ;
+    skos:definition "A datatype from which a primitive datatype is derived."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. anySimpleTypeBase is the 1.0 base. anyAtomicTypeBase is the base the 1.1 primitives use. The second individual is not the class xsddt:anyAtomicType."@en .
+
+xsd10:anySimpleTypeBase a owl:NamedIndividual , xsd10:DerivationBase ;
+    rdfs:label "anySimpleType base"@en ;
+    rdfs:comment "The base type of every primitive datatype in XML Schema 1.0 Second Edition, Part 2 section 2.5.2. Not a datatype class and not xsddt:anySimpleType."@en .
+
+xsd10:anyAtomicTypeBase a owl:NamedIndividual , xsd10:DerivationBase ;
+    owl:differentFrom xsd10:anySimpleTypeBase ;
+    rdfs:label "anyAtomicType base"@en ;
+    rdfs:comment "The base named by the owner axiom that every primitive datatype is derived from anyAtomicType. Not the class xsddt:anyAtomicType and not a 1.0 datatype."@en .
+
+xsd10:derivesFrom a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "derives from"@en ;
+    skos:definition "Relates a primitive datatype to the one datatype it is derived from."@en ;
+    rdfs:domain xsd10:PrimitiveDatatype ;
+    rdfs:range xsd10:DerivationBase ;
+    rdfs:comment "Functional. Every instance of PrimitiveDatatype derives from anySimpleTypeBase. A second base, anyAtomicTypeBase, contradicts the Part 2 section 2.5.2 axiom."@en .
+
+# ---------------------------------------------------------------------------
+# Primitive datatypes. One categorizing type for the shared false axiom.
+# ---------------------------------------------------------------------------
+
+xsd10:Primitive a owl:Class , gufo:Type ;
+    rdfs:label "primitive"@en ;
+    skos:definition "The categorized base of a primitive datatype in XML Schema 1.0 Second Edition."@en ;
+    rdfs:comment "Types, then Type. Instances of PrimitiveDatatype subclass this class. It is not a value and not a subclass of a 1.1 datatype."@en ;
+    cov:clauseNumber "2.5.2" .
+
+xsd10:PrimitiveDatatype a owl:Class , owl:NamedIndividual , gufo:Type ;
+    gufo:categorizes xsd10:Primitive ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xsd10:derivesFrom ;
+        owl:hasValue xsd10:anySimpleTypeBase
+    ] ;
+    rdfs:label "primitive datatype"@en ;
+    skos:definition "The higher-order type of the primitive datatypes of XML Schema 1.0 Second Edition, each derived from anySimpleType."@en ;
+    rdfs:comment "Types, then Type. This class categorizes Primitive, and each instance subclasses that base. The 1.0 axiom that is false of xsddt:PrimitiveDatatype is Part 2 section 2.5.2: anySimpleType is the base type of every primitive datatype. The owner axiom named here is the definition of xsddt:anyAtomicType, Every primitive datatype is derived from it, together with xsddt:baseType xsddt:anyAtomicType on each primitive. This class is not a subclass of xsddt:PrimitiveDatatype, and this module does not import https://hiltonroscoe.com/ns/gufo/xsddt#."@en ;
+    cov:clauseNumber "2.5.2" .
+
+xsd10:Date a owl:Class , owl:NamedIndividual , gufo:Type , xsd10:PrimitiveDatatype ;
+    rdfs:subClassOf xsd10:Primitive ;
+    xsd10:derivesFrom xsd10:anySimpleTypeBase ;
+    rdfs:label "date"@en ;
+    skos:definition "The primitive datatype of calendar dates in XML Schema 1.0 Second Edition, whose year field excludes 0000."@en ;
+    rdfs:comment "Types, then Type. An instance of PrimitiveDatatype, so it subclasses Primitive and derives from anySimpleType. The 1.0 axiom that is false of xsddt:date is Part 2 sections 3.2.7 and 3.2.9 together with appendix D.3.2: the year field 0000 is excluded from date. The owner axiom named here is the definition of xsddt:date, Year zero is included. This class is not a subclass of xsddt:date."@en ;
+    cov:clauseNumber "3.2.9" .
+
+xsd10:AnyURI a owl:Class , owl:NamedIndividual , gufo:Type , xsd10:PrimitiveDatatype ;
+    rdfs:subClassOf xsd10:Primitive ;
+    xsd10:derivesFrom xsd10:anySimpleTypeBase ;
+    rdfs:label "anyURI"@en ;
+    skos:definition "The primitive datatype of URI references in XML Schema 1.0 Second Edition."@en ;
+    rdfs:comment "Types, then Type. An instance of PrimitiveDatatype. The 1.0 axiom that is false of xsddt:anyURI is Part 2 section 3.2.17: anyURI is a URI reference in the sense of RFC 2396 as amended by RFC 2732, not an IRI. The owner axiom named here is the definition of xsddt:anyURI, The primitive datatype of IRIs. This class is not a subclass of xsddt:anyURI."@en ;
+    cov:clauseNumber "3.2.17" .
+
+xsd10:QName a owl:Class , owl:NamedIndividual , gufo:Type , xsd10:PrimitiveDatatype ;
+    rdfs:subClassOf xsd10:Primitive ;
+    xsd10:derivesFrom xsd10:anySimpleTypeBase ;
+    rdfs:label "QName"@en ;
+    skos:definition "The primitive datatype of qualified names in XML Schema 1.0 Second Edition, whose namespace name is a URI reference."@en ;
+    rdfs:comment "Types, then Type. An instance of PrimitiveDatatype. The 1.0 axiom that is false of xsddt:QName is Part 2 section 3.2.18: the namespace name is an anyURI, and that anyURI is a URI reference. The owner axiom named here is the definition of xsddt:QName, which admits a non-URI IRI under the 1.1-based definitions, and the statement on xsddt:NonUriIriNamespaceName that the 1.0-based QName datatype does not admit it. This class is not a subclass of xsddt:QName."@en ;
+    cov:clauseNumber "3.2.18" .
+
+xsd10:hasDatatype a owl:ObjectProperty ;
+    rdfs:label "has datatype"@en ;
+    skos:definition "Relates an admitted value to the primitive datatype that admits it."@en ;
+    rdfs:range xsd10:PrimitiveDatatype ;
+    rdfs:comment "Not a classifies property. The datatype is a type. The value is not a subclass of that type."@en .
+
+# ---------------------------------------------------------------------------
+# Date values. The datatype is not a subclass of the value.
+# ---------------------------------------------------------------------------
+
+xsd10:DateValue a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    owl:disjointWith xsd10:YearZeroDate ;
+    rdfs:label "date value"@en ;
+    skos:definition "A date value whose year field is not 0000."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. A value admitted by Date. Disjoint with YearZeroDate. Not a subclass of the datatype and not a subclass of xsddt:date."@en ;
+    cov:clauseNumber "3.2.9" .
+
+xsd10:YearZeroDate a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "year-zero date"@en ;
+    skos:definition "A calendar value whose year field is 0000, excluded from the 1.0 date datatype."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. Not a 1.0 date value. Not the class xsddt:YearZeroDate and not a subclass of xsddt:date. The owner axiom Year zero is included is false of xsd10:Date."@en ;
+    cov:clauseNumber "3.2.9" .
+
+# ---------------------------------------------------------------------------
+# anyURI values.
+# ---------------------------------------------------------------------------
+
+xsd10:UriReference a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    owl:disjointWith xsd10:NonUriIri ;
+    rdfs:label "URI reference"@en ;
+    skos:definition "A URI reference as anyURI admits it in XML Schema 1.0 Second Edition."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. Disjoint with NonUriIri. The owner axiom The primitive datatype of IRIs is false of xsd10:AnyURI."@en ;
+    cov:clauseNumber "3.2.17" .
+
+xsd10:NonUriIri a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "non-URI IRI"@en ;
+    skos:definition "An IRI that is not a URI reference, excluded from the 1.0 anyURI datatype."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. Not a value of xsd10:AnyURI."@en ;
+    cov:clauseNumber "3.2.17" .
+
+# ---------------------------------------------------------------------------
+# QName namespace names.
+# ---------------------------------------------------------------------------
+
+xsd10:UriNamespaceName a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    owl:disjointWith xsd10:NonUriIriNamespace ;
+    rdfs:label "URI namespace name"@en ;
+    skos:definition "A namespace name that is a URI reference, as a 1.0 QName requires."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. Disjoint with NonUriIriNamespace."@en ;
+    cov:clauseNumber "3.2.18" .
+
+xsd10:NonUriIriNamespace a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "non-URI IRI namespace"@en ;
+    skos:definition "A namespace name that is a non-URI IRI, excluded from the 1.0 QName datatype."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. The owner class xsddt:NonUriIriNamespaceName says the 1.0-based QName datatype does not admit this. This class is not that class and is not a subclass of it."@en ;
+    cov:clauseNumber "3.2.18" .
+
+# ---------------------------------------------------------------------------
+# Schema document element. XML 1.0 Second Edition, not an implementation-defined edition.
+# ---------------------------------------------------------------------------
+
+xsd10:CharacterRuleSet a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "character rule set"@en ;
+    skos:definition "The character rules of one XML edition."@en ;
+    rdfs:comment "Abstract individual, then AbstractIndividualType. Not an import of an XML ontology."@en ;
+    cov:clauseNumber "2.2" .
+
+xsd10:xml10CharacterRules a owl:NamedIndividual , xsd10:CharacterRuleSet ;
+    rdfs:label "XML 1.0 character rules"@en ;
+    rdfs:comment "The character rules of XML 1.0 (Second Edition), the edition Part 1 section 2.2 requires of a schema document."@en .
+
+xsd10:xml11CharacterRules a owl:NamedIndividual , xsd10:CharacterRuleSet ;
+    owl:differentFrom xsd10:xml10CharacterRules ;
+    rdfs:label "XML 1.1 character rules"@en ;
+    rdfs:comment "A witness for XML 1.1 character rules, including NEL. A 1.0 schema document does not use this set. Not an import of an XML 1.1 ontology."@en .
+
+xsd10:usesCharacterRules a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "uses character rules"@en ;
+    skos:definition "Relates a schema-document element to the one character-rule set of the XML edition it is spelled in."@en ;
+    rdfs:domain xsd10:SchemaDocumentElement ;
+    rdfs:range xsd10:CharacterRuleSet ;
+    rdfs:comment "Functional. A 1.0 schema document uses XML 1.0 character rules."@en ;
+    cov:clauseNumber "2.2" .
+
+xsd10:SchemaDocumentElement a owl:Class , owl:NamedIndividual , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty xsd10:usesCharacterRules ;
+        owl:hasValue xsd10:xml10CharacterRules
+    ] ;
+    rdfs:label "schema document element"@en ;
+    skos:definition "An element in the XML transfer syntax that spells a schema component, fixed to XML 1.0 (Second Edition)."@en ;
+    rdfs:comment "Object, then Kind, under functional complex. The element is not the schema component. There is no class named Document. The 1.0 axiom that is false of xsdstr:SchemaDocumentElement is Part 1 section 2.2: schema documents and assessment candidates are well-formed under XML 1.0 (Second Edition). The owner axiom named here is that section 1.4 makes the XML edition implementation-defined, so the element is not fixed to XML 1.1 character rules, including NEL, and a schema document may use XML 1.0 character rules. This class is not a subclass of xsdstr:SchemaDocumentElement and this module does not import https://hiltonroscoe.com/ns/gufo/xsdstr#."@en ;
+    cov:clauseNumber "2.2" .

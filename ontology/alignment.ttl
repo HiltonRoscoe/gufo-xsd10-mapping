@@ -1,0 +1,45 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix xsddt: <https://hiltonroscoe.com/ns/gufo/xsddt#> .
+@prefix xsdstr: <https://hiltonroscoe.com/ns/gufo/xsdstr#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# The only module that states markup:alignsWith. The property is not redeclared.
+# Targets are named individuals. This module does not import
+# https://hiltonroscoe.com/ns/gufo/xsdstr# or https://hiltonroscoe.com/ns/gufo/xsddt#
+# and does not subclass a class in either namespace.
+# Each comment names the owner axiom that is false.
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#alignment> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xsd10#deltas> ,
+            <https://hiltonroscoe.com/ns/gufo/xsd10#> ,
+            <http://purl.org/nemo/gufo#> ,
+            <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XSD 1.0 mapping alignment"@en ;
+    rdfs:comment "Alignment only. Owner axioms named here: xsddt:anyAtomicType Every primitive datatype is derived from it; xsddt:date Year zero is included; xsddt:anyURI The primitive datatype of IRIs; xsddt:QName admits a non-URI IRI; xsdstr:SchemaDocumentElement section 1.4 makes the XML edition implementation-defined."@en .
+
+xsddt:PrimitiveDatatype a owl:NamedIndividual .
+xsddt:date a owl:NamedIndividual .
+xsddt:anyURI a owl:NamedIndividual .
+xsddt:QName a owl:NamedIndividual .
+xsdstr:SchemaDocumentElement a owl:NamedIndividual .
+
+# Owner axiom: xsddt:anyAtomicType, Every primitive datatype is derived from it,
+# and xsddt:baseType xsddt:anyAtomicType. False under Part 2 §2.5.2.
+xsd10:PrimitiveDatatype markup:alignsWith xsddt:PrimitiveDatatype .
+
+# Owner axiom: xsddt:date, Year zero is included. False under Part 2 §3.2.9.
+xsd10:Date markup:alignsWith xsddt:date .
+
+# Owner axiom: xsddt:anyURI, The primitive datatype of IRIs. False under Part 2 §3.2.17.
+xsd10:AnyURI markup:alignsWith xsddt:anyURI .
+
+# Owner axiom: xsddt:QName admits a non-URI IRI, and xsddt:NonUriIriNamespaceName
+# says the 1.0-based QName datatype does not. False under Part 2 §3.2.18.
+xsd10:QName markup:alignsWith xsddt:QName .
+
+# Owner axiom: xsdstr:SchemaDocumentElement, section 1.4 makes the XML edition
+# implementation-defined. False under Part 1 §2.2, which builds on XML 1.0 (Second Edition).
+xsd10:SchemaDocumentElement markup:alignsWith xsdstr:SchemaDocumentElement .

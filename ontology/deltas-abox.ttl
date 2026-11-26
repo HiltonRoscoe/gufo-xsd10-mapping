@@ -1,0 +1,43 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#deltas-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/xsd10#deltas> ,
+            <https://hiltonroscoe.com/ns/gufo/xsd10#> ,
+            <http://purl.org/nemo/gufo#> ,
+            <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XSD 1.0 mapping delta examples"@en ;
+    rdfs:comment "Examples of the local classes. Not a second schema document and not a citation record."@en .
+
+xsd10:sampleCalendarDate a owl:NamedIndividual , xsd10:DateValue ;
+    xsd10:hasDatatype xsd10:Date ;
+    rdfs:label "sample calendar date"@en ;
+    rdfs:comment "A date value whose year field is not 0000."@en .
+
+xsd10:sampleYearZero a owl:NamedIndividual , xsd10:YearZeroDate ;
+    rdfs:label "sample year zero"@en ;
+    rdfs:comment "A calendar value with year field 0000. Not a DateValue."@en .
+
+xsd10:sampleUriReference a owl:NamedIndividual , xsd10:UriReference ;
+    xsd10:hasDatatype xsd10:AnyURI ;
+    rdfs:label "sample URI reference"@en ;
+    rdfs:comment "A URI reference admitted by the 1.0 anyURI datatype."@en .
+
+xsd10:sampleNonUriIri a owl:NamedIndividual , xsd10:NonUriIri ;
+    rdfs:label "sample non-URI IRI"@en ;
+    rdfs:comment "An IRI that is not a URI reference. Not a UriReference."@en .
+
+xsd10:sampleUriNamespace a owl:NamedIndividual , xsd10:UriNamespaceName ;
+    rdfs:label "sample URI namespace name"@en ;
+    rdfs:comment "A namespace name that is a URI reference, as a 1.0 QName requires."@en .
+
+xsd10:sampleNonUriNamespace a owl:NamedIndividual , xsd10:NonUriIriNamespace ;
+    rdfs:label "sample non-URI IRI namespace"@en ;
+    rdfs:comment "A namespace name that is a non-URI IRI. Not a UriNamespaceName."@en .
+
+xsd10:sampleSchemaElement a owl:NamedIndividual , xsd10:SchemaDocumentElement ;
+    xsd10:usesCharacterRules xsd10:xml10CharacterRules ;
+    rdfs:label "sample schema element"@en ;
+    rdfs:comment "A schema-document element spelled with XML 1.0 character rules."@en .

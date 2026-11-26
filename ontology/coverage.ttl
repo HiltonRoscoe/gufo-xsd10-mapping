@@ -1,0 +1,81 @@
+@prefix xsd10: <https://hiltonroscoe.com/ns/gufo/xsd10#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xsd10#coverage> a owl:Ontology ;
+    dc:title "gUFO-XSD 1.0 mapping clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology. This file does not import that vocabulary."@en .
+
+xsd10:Coverage-2_5_2 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.5.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy xsd10:PrimitiveDatatype ;
+    rdfs:label "2.5.2 coverage"@en .
+
+xsd10:Coverage-3_2_9 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.2.9" ;
+    cov:status "encoded" ;
+    cov:addressedBy xsd10:Date ;
+    rdfs:label "3.2.9 coverage"@en .
+
+xsd10:Coverage-3_2_17 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.2.17" ;
+    cov:status "encoded" ;
+    cov:addressedBy xsd10:AnyURI ;
+    rdfs:label "3.2.17 coverage"@en .
+
+xsd10:Coverage-3_2_18 a cov:ClauseCoverage ;
+    cov:clauseNumber "3.2.18" ;
+    cov:status "encoded" ;
+    cov:addressedBy xsd10:QName ;
+    rdfs:label "3.2.18 coverage"@en .
+
+xsd10:Coverage-2_2 a cov:ClauseCoverage ;
+    cov:clauseNumber "2.2" ;
+    cov:status "encoded" ;
+    cov:addressedBy xsd10:SchemaDocumentElement ;
+    rdfs:label "2.2 coverage"@en .
+
+xsd10:Coverage-11s-3_12 a cov:ClauseCoverage ;
+    cov:clauseNumber "11s-3.12" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Type alternatives exist only in XSD 1.1 Part 1 section 3.12. XML Schema Part 1 Second Edition has no type-alternative component; its section 3.12 is notation declarations. There is no 1.0 delta. xsdstr:TypeAlternative is not redeclared. The test is XPath 2.0, and this mapping does not import an XPath ontology."@en ;
+    rdfs:label "11s-3.12 coverage"@en .
+
+xsd10:Coverage-11s-3_13 a cov:ClauseCoverage ;
+    cov:clauseNumber "11s-3.13" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Assertions exist only in XSD 1.1 Part 1 section 3.13. XML Schema Part 1 Second Edition has no assertion component; its section 3.13 is annotations. There is no 1.0 delta. xsdstr:Assertion is not redeclared."@en ;
+    rdfs:label "11s-3.13 coverage"@en .
+
+xsd10:Coverage-11s-open-content a cov:ClauseCoverage ;
+    cov:clauseNumber "11s-open-content" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Open content and default open content exist only in XSD 1.1. XML Schema Part 1 Second Edition has no open-content property, so there is no 1.0 delta. The structures ontology declares no open-content class, and this mapping does not invent one."@en ;
+    rdfs:label "11s-open-content coverage"@en .
+
+xsd10:Coverage-11d-anyAtomicType a cov:ClauseCoverage ;
+    cov:clauseNumber "11d-anyAtomicType" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "anyAtomicType exists only in XSD 1.1 Part 2. XML Schema Part 2 Second Edition has no such datatype, so there is no 1.0 class to align. The derivation consequence is encoded as clause 2.5.2 on xsd10:PrimitiveDatatype. This leaf does not declare xsddt:anyAtomicType."@en ;
+    rdfs:label "11d-anyAtomicType coverage"@en .
+
+xsd10:Coverage-11d-new-builtins a cov:ClauseCoverage ;
+    cov:clauseNumber "11d-new-builtins" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "yearMonthDuration, dayTimeDuration, and dateTimeStamp exist only as XSD 1.1 ordinary datatypes. XML Schema Part 2 Second Edition has duration and dateTime and does not have these three types, so there is no 1.0 delta and no local class."@en ;
+    rdfs:label "11d-new-builtins coverage"@en .
+
+xsd10:Coverage-11d-4_3_13 a cov:ClauseCoverage ;
+    cov:clauseNumber "11d-4.3.13" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The assertion facet exists only in XSD 1.1. XML Schema Part 2 Second Edition has no assertion facet, so there is no 1.0 delta. Evaluating the facet needs XPath 2.0 and the XDM. https://hiltonroscoe.com/ns/gufo/xdm# has no repository here and is not imported. xsddt:AssertionFacet is not redeclared."@en ;
+    rdfs:label "11d-4.3.13 coverage"@en .
+
+xsd10:Coverage-11d-explicitTimezone a cov:ClauseCoverage ;
+    cov:clauseNumber "11d-explicitTimezone" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The explicitTimezone facet exists only in XSD 1.1. XML Schema Part 2 Second Edition has no such facet, so there is no 1.0 delta. xsddt:ExplicitTimezoneFacet is not redeclared."@en ;
+    rdfs:label "11d-explicitTimezone coverage"@en .
