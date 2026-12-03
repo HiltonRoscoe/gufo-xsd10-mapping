@@ -1,0 +1,8 @@
+{
+  "title": "gufo-xsd10-mapping",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "alignment": "alignment.ttl",
+    "deltas": "deltas.ttl"
+  }
+}
